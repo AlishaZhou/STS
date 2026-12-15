@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    cursor: default;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+@font-face {
+    font-family: "Sundial";
+    src: url(ApfelGrotezk-RemixedVF.ttf);
+}
+
+body {
+    font-family: "Sundial";
+    /* background-color: black; */
+    color: black;
+    /* -webkit-text-stroke: 0.5px;
+    -webkit-text-stroke-color: black; */
+}
+
+.poem {
+    white-space: pre-wrap;
+    letter-spacing: .5vw;
+    line-height: 50%;
+    /* word-spacing: 11.5px; */
+    font-size: 10vw;
+    font-variation-settings: "HOUR" 100;
+    text-align: center;
+    padding: 500px 0px 500px 0px;
+}
+.descrip {
+    white-space: pre-wrap;
+    letter-spacing: .5vw;
+    line-height: 50%;
+    /* word-spacing: 11.5px; */
+    font-size: 25vw;
+    font-variation-settings: "HOUR" 100;
+    text-align: center;
+    padding: 500px 0px 500px 0px;
+}
+@keyframes popUp {
+    0% {
+        filter: saturate(0) contrast(4) brightness(.1) blur(5px);
+        opacity: 0;
+        scale: .95;
+        translate: 0 4rem;
+    }
+
+    25% {
+        filter: saturate(0) contrast(4) brightness(.1) blur(5px);
+        opacity: 0;
+        scale: .95;
+        translate: 0 4rem;
+    }
+
+    50% {
+        filter: none;
+        opacity: 1;
+        translate: 0 0;
+    }
+
+    75% {
+        filter: saturate(0) contrast(4) brightness(.1) blur(5px);
+        opacity: 0;
+        scale: .95;
+        translate: 0 4rem;
+    }
+
+    100% {
+        filter: saturate(0) contrast(4) brightness(.1) blur(5px);
+        opacity: 0;
+        scale: .95;
+        translate: 0 4rem;
+    }
+}
+
+@keyframes timePass {
+    0% {
+        font-variation-settings: "HOUR" 100;
+    }
+
+    50% {
+        font-variation-settings: "HOUR" 1200;
+    }
+
+    100% {
+        font-variation-settings: "HOUR" 100;
+    }
+}
+
+p {
+    font-variation-settings: "HOUR" 100;
+    /* transition: [transition-property] [transition-duration] [transition-timing-function] [transition-delay];
+ */
+    transition: 1s ease-in-out;
+    animation: popUp, timePass;
+    animation-timeline: view(), scroll();
+}
+
+p:hover {
+    cursor: default;
+}
+
+a {
+    font-family: "Sundial";
+    white-space: pre-wrap;
+    letter-spacing: .5vw;
+    line-height: 50%;
+    /* word-spacing: 11.5px; */
+    font-size: 10vw;
+    font-variation-settings: "HOUR" 100;
+    border: none;
+    background-color: transparent;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    /* padding: 50px 0px 50px 0px; */
+    transition-duration: 1s;
+}
+
+a:hover {
+        cursor: pointer;
+        background-color: black;
+        color: white;
+}
+@keyframes timePassing {
+    0% {
+        font-variation-settings: "HOUR" 100;
+    }
+    75% {
+        font-variation-settings: "HOUR" 100;
+    }
+    100% {
+        font-variation-settings: "HOUR" 900;
+    }
+}
+.description{
+        white-space: pre-wrap;
+        font-size: 15vw;
+        padding: 20px;
+        animation: timePassing;
+        animation-timeline: scroll();
+}
