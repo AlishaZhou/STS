@@ -3,14 +3,14 @@ const windowHeight=window.innerHeight
 
 function handleScroll (e) {
     if(e.deltaY > 0){
-        if(websiteHeight-windowHeight===window.scrollY){
-            window.scrollTo(0,0)
+        if(websiteHeight-windowHeight===Math.floor(window.scrollY)){
+            window.scrollTo(0,0);
         }
-        console.log("downwards")
+        console.log(websiteHeight, windowHeight, window.scrollY)
     }
     else{
-        if(window.scrollY===0){
-            window.scrollTo(0,websiteHeight)
+        if(window.scrollY==0){
+            window.scrollTo(0,websiteHeight);
         }
         console.log("upwards")
     }
